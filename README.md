@@ -2,7 +2,7 @@
 
 **Prepared by:** Tapaswani Guru | **Passed CFA Level I** | **Location:** Mumbai, India  
 **Core Stack:** Microsoft Excel (Dynamic Arrays, PivotTables) · Power Query (ETL) · Power BI (DAX, VertiPaq Data Modeling) · Financial & Index Methodology  
-**Connect:** [LinkedIn](https://www.linkedin.com/in/tapaswani-g-ba7a36218/) · [Email](mailto:tapa2001swani@gmail.com)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/tapaswani-g-ba7a36218/) 
 
 > **Model Integrity Note:** All workbooks are built from scratch using structured ETL pipelines and institutional financial methodologies. To protect template architecture, raw `.xlsx` and `.pbix` files are not hosted publicly—**live Excel and Power BI models are available for real-time screen-share walkthroughs upon request.**
 
@@ -130,4 +130,4 @@ CALCULATE (
 
 ---
 
-*Built for institutional market data, index operations, ESG analytics, and client-service workflows. Reach out via [LinkedIn](https://www.linkedin.com/in/tapaswani-g-ba7a36218/) or [Email](mailto:tapa2001swani@gmail.com) for a live screen-share walkthrough of any model.*
+*Built for institutional market data, index operations, ESG analytics, and client-service workflows. Reach out via [LinkedIn](https://www.linkedin.com/in/tapaswani-g-ba7a36218/) for a live screen-share walkthrough of any model.*
