@@ -52,7 +52,7 @@ CALCULATE (
             SUM ( Macro_Engine[Hedged_INR] ) - SUM ( Macro_Engine[Unhedged_INR] ),
             Macro_Engine[Date] = LatestDate
         ),
-    REMOVEFILTERS ( Macro_Engine[Arb_Signal] )
+    REMOVEFILTERS ( Macro_Engine )
 )
 ```
 
